@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 205" fill="none">
+<path fill="#c6def3" d="M0 170c140-80 200-20 300-34 110-17 160-45 260-23s240 0 308-10c166-30 199 31 336-15 111-37 158-69 296-74v191H0Z"/>
+<path fill="#aecfe6" d="M1500 25c-67 0-72 18-122 23-43 4-82 13-120 44-25 20-67 26-88 52h330Z"/>
+<path fill="#9cc7df" d="M0 129h1500v76H0Z"/>
+<path stroke="#e5f6ff" stroke-width="3" stroke-linecap="round" d="M185 142h272m-355 10h156m146 15h122m-458 21h274m248-12h108m-92 13h75m357-42h283m-118 24h80m-637-35h79"/>
+<path fill="#6d9fb7" d="M0 119c35 1 115 19 135 30s47 12 83 16c-13 7-95 7-112 9s-75 8-106 8Z"/>
+<path fill="#528797" d="M1500 76c-65 10-68 32-114 45-11 3-5 16-24 28s-45 10-60 17c17 10 161 7 198 7Z"/>
+<g transform="translate(420 91)"><path fill="#f8fcff" d="M4 45 28 2v43zm29 0V13l15 32z"/><path fill="#366782" d="m0 49 53-1-9 7H9Z"/></g>
+<g fill="#396e7e"><path d="M1500 115c-19-14-59 7-79 25-32 28-79 30-102 37-37 13-147 10-182 28h363Z"/><ellipse cx="1467" cy="87" rx="9" ry="47"/><ellipse cx="1491" cy="84" rx="8" ry="33"/><ellipse cx="1424" cy="120" rx="6" ry="27"/></g></svg>

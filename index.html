@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sojourn · Compare hotels in Chrome</title>
+<meta name="description" content="Keep hotel links, room prices and your notes together. Compare the exact rooms you like and remember why you chose one.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="/key.svg"><link rel="stylesheet" href="/site.css"><script type="module" src="/preview.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to comparison</a>
+<header><nav class="wrap"><a class="brand" href="/"><img width="34" height="34" alt="" src="/key.svg">Sojourn</a><a class="how" href="#how">How it works</a><a href="/help">Help</a><a class="nav-cta" href="#compare" data-demo>Try it now <span aria-hidden="true">↗</span></a></nav></header>
+<main id="main">
+<div class="hero">
+<div class="wrap layout">
+<section class="intro">
+<div class="eyebrow"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20m-17-3h2m1 0h2m6 3v11"/></svg>Hotel shortlists for Chrome</div>
+<h1>Which hotel was <em>the quiet one?</em></h1>
+<p>Save a room while you browse. Compare prices, cancellation terms and your notes in one tab, even when the hotels are on different sites.</p>
+<div class="actions"><a class="cta" href="#compare" data-demo>Compare two stays <span aria-hidden="true">→</span></a></div>
+<p class="status">Try the example here. The Chrome extension is coming soon.</p>
+</section>
+<section class="board" aria-label="Interactive comparison" id="compare">
+<div class="bar"><div><span class="mini" id="badge">Fictional example</span><h2 id="tripName">A weekend by the sea</h2></div><button type="button" id="edit">Edit rooms</button></div>
+<div class="options" aria-label="Compare by" role="group"><button aria-pressed="true">Noise</button><button aria-pressed="false">Cancellation</button><button aria-pressed="false">Price</button></div>
+<div class="rooms" aria-live="polite">
+<article><img src="/harbour.svg" alt="" width="240" height="148"><h3>Harbour House</h3><div class="room">Courtyard double</div><p class="cost">£420 <small>total</small></p><p class="notes">Street noise until late. Ask for a room facing the courtyard.</p></article>
+<article><img src="/garden.svg" alt="" width="240" height="148"><h3>Morrow Garden</h3><div class="room">Garden king</div><p class="cost">£468 <small>total</small></p><p class="notes">Quiet at night on the garden side, even with the window open.</p></article>
+</div>
+<div class="bottom"><span id="caption">Switch topics to compare your notes.</span><button type="button" hidden id="reset">Reset example</button></div>
+</section>
+</div></div>
+<section class="wrap guide" id="how"><h2>From a shortlist to a choice</h2>
+<div class="steps">
+<article><span>1</span><h3>Save the listing</h3><p>Click the blue key on a hotel tab. Check the name and link, then save it to a trip.</p></article>
+<article><span>2</span><h3>Keep the exact rate</h3><p>Add the room, total price and terms you saw. Save another room at the same hotel if the deal is different.</p></article>
+<article><span>3</span><h3>Compare side by side</h3><p>Pick up to three rooms. Check what you wrote about noise or access, then mark your first choice and say why.</p></article>
+</div>
+</section>
+<section class="trust"><div class="wrap"><h2>Your trip stays in Chrome</h2><p>No account needed. Your saved stays live in your Chrome profile. Invited testers can send selected notes for an AI check after reviewing them.</p><a href="/privacy">How we handle your data →</a></div></section>
+</main>
+<footer class="wrap"><a class="brand" href="/"><img src="/key.svg" alt="" width="24" height="24">Sojourn</a><a href="/help">Help</a><a href="/privacy">Privacy</a><a href="mailto:sojourn.agent@gmail.com">Contact</a></footer>
+<dialog aria-labelledby="edit-title"><form id="editor"><h2 id="edit-title">Compare two stays</h2><p>Only this tab sees these details. Reload to clear them.</p>
+<div class="formcols"></div>
+<div class="controls"><button type="button" id="cancel">Cancel</button><button type="submit" class="cta">Compare rooms</button></div></form></dialog>
+</body></html>
